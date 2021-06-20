@@ -23,4 +23,4 @@ Change base in `set mods=base` to a list of ids of required mods. To get current
 
 Whenever you want to change your modpack, open the required .bat file.
 
-This script also creates download options for factoriomodtool, so you can your modpacks to your friends and the script will automatically download missing mods.
+This script also creates download options for factoriomodtool, so you can send your modpacks to your friends and the script will automatically download missing mods.
