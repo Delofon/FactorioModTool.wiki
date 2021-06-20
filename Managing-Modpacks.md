@@ -1,4 +1,4 @@
-To easily switch between different modpacks, create a new .bat file with the following script in it:
+To easily switch between different modpacks, create a new .bat file for each modpack that you want with the following script in it:
 
     @rem Modpack with Factorio Mod Tool
 
