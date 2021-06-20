@@ -21,6 +21,6 @@ To easily switch between different modpacks, create a new .bat file for each mod
 
 Change base in `set mods=base` to a list of ids of required mods. To get current enabled mods' ids, use `factoriomodtool --get-mods` and copy the output string into this script.
 
-Whenever you want to change your modpack, open the required .bat file.
+Whenever you want to change your modpack, launch the required .bat file.
 
 This script also creates download options for factoriomodtool, so you can send your modpacks to your friends and the script will automatically download missing mods.
